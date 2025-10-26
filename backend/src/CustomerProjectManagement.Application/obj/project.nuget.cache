@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "aUnpZqiEdPg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\TOSHIBA\\Desktop\\Matritza\\MatritzaManagment\\backend\\src\\CustomerProjectManagement.Application\\CustomerProjectManagement.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\TOSHIBA\\.nuget\\packages\\microsoft.aspnetcore.http.features\\5.0.17\\microsoft.aspnetcore.http.features.5.0.17.nupkg.sha512",
+    "C:\\Users\\TOSHIBA\\.nuget\\packages\\microsoft.extensions.primitives\\5.0.1\\microsoft.extensions.primitives.5.0.1.nupkg.sha512",
+    "C:\\Users\\TOSHIBA\\.nuget\\packages\\questpdf\\2024.12.0\\questpdf.2024.12.0.nupkg.sha512",
+    "C:\\Users\\TOSHIBA\\.nuget\\packages\\system.io.pipelines\\5.0.2\\system.io.pipelines.5.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}

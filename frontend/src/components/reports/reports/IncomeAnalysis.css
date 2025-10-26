@@ -1,0 +1,160 @@
+.income-analysis {
+  padding: 20px;
+}
+
+.income-summary-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.summary-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border-right: 4px solid;
+}
+
+.summary-card.total {
+  border-color: #3498db;
+}
+
+.summary-card.received {
+  border-color: #2ecc71;
+}
+
+.summary-card.pending {
+  border-color: #f39c12;
+}
+
+.summary-card.overdue {
+  border-color: #e74c3c;
+}
+
+.summary-card svg {
+  font-size: 30px;
+  opacity: 0.8;
+}
+
+.summary-card.total svg { color: #3498db; }
+.summary-card.received svg { color: #2ecc71; }
+.summary-card.pending svg { color: #f39c12; }
+.summary-card.overdue svg { color: #e74c3c; }
+
+.card-label {
+  font-size: 13px;
+  color: #7f8c8d;
+  margin-bottom: 5px;
+}
+
+.card-value {
+  font-size: 22px;
+  font-weight: 700;
+  color: #2c3e50;
+}
+
+.card-percentage {
+  font-size: 12px;
+  color: #27ae60;
+  margin-top: 4px;
+}
+
+.card-days {
+  font-size: 12px;
+  color: #e74c3c;
+  margin-top: 4px;
+}
+
+.top-items-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.top-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 12px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+
+.top-item:hover {
+  background: #e9ecef;
+}
+
+.item-rank {
+  font-size: 18px;
+  font-weight: 700;
+  color: #3498db;
+  width: 30px;
+}
+
+.item-info {
+  flex: 1;
+}
+
+.item-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.item-customer,
+.item-projects {
+  font-size: 12px;
+  color: #7f8c8d;
+  margin-top: 2px;
+}
+
+.item-value {
+  text-align: left;
+}
+
+.item-amount {
+  font-size: 16px;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.item-collection {
+  font-size: 11px;
+  color: #27ae60;
+  margin-top: 2px;
+}
+
+.item-reliability {
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 12px;
+  display: inline-block;
+  margin-top: 4px;
+  font-weight: 500;
+}
+
+.item-reliability.excellent {
+  background: rgba(46, 204, 113, 0.1);
+  color: #27ae60;
+}
+
+.item-reliability.good {
+  background: rgba(52, 152, 219, 0.1);
+  color: #3498db;
+}
+
+.item-reliability.fair {
+  background: rgba(243, 156, 18, 0.1);
+  color: #f39c12;
+}
+
+.item-reliability.poor {
+  background: rgba(231, 76, 60, 0.1);
+  color: #e74c3c;
+}

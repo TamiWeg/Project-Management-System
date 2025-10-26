@@ -1,0 +1,427 @@
+.payment-summary-container {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-lg);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  position: relative;
+  animation: fadeIn 0.5s ease-out;
+  font-family: 'Heebo', sans-serif;
+}
+
+.payment-summary-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--primary) 0%, var(--secondary) 100%);
+  border-radius: var(--radius-xl) var(--radius-xl) 0 0;
+}
+
+.summary-header {
+  margin-bottom: 2rem;
+  padding-top: 0.5rem;
+}
+
+.summary-header h3 {
+  margin: 0 0 1rem 0;
+  color: var(--text-primary);
+  font-size: 1.25rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.summary-header h3::after {
+  content: '';
+  flex: 1;
+  height: 2px;
+  background: linear-gradient(90deg, var(--primary) 0%, transparent 100%);
+  margin-right: 1rem;
+}
+
+.progress-bar-container {
+  position: relative;
+  margin-bottom: 0.5rem;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 28px;
+  background: linear-gradient(135deg, var(--gray-100) 0%, var(--gray-200) 100%);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  position: relative;
+  box-shadow: var(--shadow-inner);
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(135deg, var(--success) 0%, var(--success-light) 100%);
+  transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+  border-radius: var(--radius-full);
+  position: relative;
+  overflow: hidden;
+}
+
+.progress-fill::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  animation: shimmer 2s infinite;
+}
+
+@keyframes shimmer {
+  0% { left: -100%; }
+  100% { left: 100%; }
+}
+
+.progress-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-weight: 600;
+  color: var(--text-primary);
+  font-size: 0.875rem;
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.9);
+  z-index: 1;
+}
+
+.summary-cards {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+}
+
+.summary-card {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.875rem;
+  border-radius: var(--radius-lg);
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(5px);
+  border: 1px solid var(--border-color-light);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+  flex: 1;
+  min-width: 0;
+}
+
+.summary-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 3px;
+  height: 100%;
+  background: var(--primary);
+  transition: width 0.3s ease;
+}
+
+.summary-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-xl);
+  border-color: var(--primary-light);
+}
+
+.summary-card:hover::before {
+  width: 5px;
+}
+
+.summary-card.total {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+  color: white;
+  border: none;
+}
+
+.summary-card.total::before {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.summary-card.received {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, var(--success-bg) 100%);
+}
+
+.summary-card.received::before {
+  background: var(--success);
+}
+
+.summary-card.balance {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, var(--info-bg) 100%);
+}
+
+.summary-card.balance::before {
+  background: var(--info);
+}
+
+.summary-card.overdue {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, var(--danger-bg) 100%);
+}
+
+.summary-card.overdue::before {
+  background: var(--danger);
+}
+
+.summary-card.next-payment {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, var(--warning-bg) 100%);
+}
+
+.summary-card.next-payment::before {
+  background: var(--warning);
+}
+
+.card-icon {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-lg);
+  background: rgba(255, 255, 255, 0.5);
+  font-size: 1.125rem;
+  transition: all 0.3s ease;
+}
+
+.summary-card.total .card-icon {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+}
+
+.summary-card.received .card-icon {
+  background: var(--success-bg);
+  color: var(--success);
+}
+
+.summary-card.balance .card-icon {
+  background: var(--info-bg);
+  color: var(--info);
+}
+
+.summary-card.overdue .card-icon {
+  background: var(--danger-bg);
+  color: var(--danger);
+}
+
+.summary-card.next-payment .card-icon {
+  background: var(--warning-bg);
+  color: var(--warning);
+}
+
+.summary-card:hover .card-icon {
+  transform: scale(1.1) rotate(5deg);
+}
+
+.card-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.card-label {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+  letter-spacing: 0.025em;
+}
+
+.summary-card.total .card-label {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.card-value {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  font-family: 'Inter', sans-serif;
+}
+
+.summary-card.total .card-value {
+  color: white;
+}
+
+.card-sub {
+  font-size: 0.75rem;
+  color: var(--text-tertiary);
+  font-weight: 500;
+}
+
+.summary-card.total .card-sub {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.summary-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, var(--gray-50) 0%, var(--gray-100) 100%);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-color-light);
+}
+
+.stat-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: var(--radius-md);
+  transition: all 0.3s ease;
+}
+
+.stat-item:hover {
+  background: white;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.stat-icon {
+  font-size: 1.25rem;
+  color: var(--primary);
+  transition: all 0.3s ease;
+}
+
+.stat-icon.received {
+  color: var(--success);
+}
+
+.stat-icon.pending {
+  color: var(--warning);
+}
+
+.stat-icon.overdue {
+  color: var(--danger);
+}
+
+.stat-item:hover .stat-icon {
+  transform: scale(1.2) rotate(10deg);
+}
+
+.stat-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+}
+
+.stat-label {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+  letter-spacing: 0.025em;
+}
+
+.stat-value {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  font-family: 'Inter', sans-serif;
+}
+
+/* Loading state */
+.loading {
+  text-align: center;
+  padding: 3rem;
+  color: var(--text-secondary);
+}
+
+/* Error state */
+.error-message {
+  background: var(--danger-bg);
+  border: 1px solid var(--danger-light);
+  color: var(--danger);
+  padding: 1rem 1.5rem;
+  border-radius: var(--radius-lg);
+  text-align: center;
+  margin-bottom: 1.5rem;
+  animation: slideIn 0.3s ease-out;
+}
+
+/* No data state */
+.no-payments {
+  text-align: center;
+  padding: 2rem;
+  color: var(--text-secondary);
+  font-style: italic;
+}
+
+/* Tablet responsiveness */
+@media (max-width: 1024px) {
+  .summary-cards {
+    flex-wrap: wrap;
+  }
+
+  .summary-card {
+    flex: 1 1 calc(50% - 0.5rem);
+  }
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .payment-summary-container {
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .summary-cards {
+    flex-direction: column;
+  }
+
+  .summary-card {
+    flex: 1 1 100%;
+  }
+
+  .summary-stats {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 1rem;
+  }
+
+  .stat-item {
+    padding: 0.5rem;
+  }
+
+  .card-value {
+    font-size: 1.125rem;
+  }
+
+  .stat-value {
+    font-size: 1rem;
+  }
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}

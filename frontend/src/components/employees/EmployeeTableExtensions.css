@@ -1,0 +1,86 @@
+/* Employee-specific styling extensions for customer table design */
+
+.salary-cell {
+  min-width: 120px;
+  font-size: 0.7rem;
+}
+
+.salary-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+}
+
+.salary-amount {
+  font-weight: 600;
+  color: var(--gray-900);
+  font-size: 0.75rem;
+}
+
+.salary-type {
+  font-size: 0.65rem;
+  color: var(--gray-600);
+}
+
+.hourly-wage {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.65rem;
+  color: var(--primary);
+}
+
+.hourly-wage .icon {
+  font-size: 0.6rem;
+}
+
+.no-salary {
+  color: var(--gray-400);
+  font-style: italic;
+  font-size: 0.65rem;
+}
+
+.history-btn {
+  background: linear-gradient(135deg, #6b7280 0%, #9ca3af 100%);
+  color: white;
+  box-shadow: 0 2px 8px rgba(107, 114, 128, 0.3);
+}
+
+.history-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(107, 114, 128, 0.5);
+  background: linear-gradient(135deg, #4b5563 0%, #6b7280 100%);
+  border-color: #4b5563;
+}
+
+.history-btn:active {
+  transform: translateY(0) scale(0.95);
+}
+
+/* Adjust actions cell width for 3 buttons instead of 2 */
+.customer-table .actions-cell {
+  margin-top: 10px;
+  width: 110px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+}
+
+/* Responsive adjustments for employee table specific elements */
+@media (max-width: 1200px) {
+  .salary-cell {
+    max-width: 150px;
+  }
+}
+
+@media (max-width: 768px) {
+  .salary-cell {
+    max-width: 100px;
+  }
+}
+
+/* Sidebar open adjustments for employee elements */
+.customer-table.sidebar-open .salary-cell {
+  max-width: 150px;
+}

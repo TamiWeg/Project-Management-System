@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(del:*)",
+      "Bash(curl:*)",
+      "Bash(dir:*)",
+      "Bash(dotnet run:*)",
+      "Bash(npm run dev:*)",
+      "Bash(dotnet ef migrations add:*)",
+      "Bash(dotnet build)",
+      "Bash(dotnet ef database:*)",
+      "Bash(taskkill:*)",
+      "mcp__playwright__browser_navigate",
+      "mcp__playwright__browser_console_messages",
+      "Bash(powershell:*)",
+      "mcp__playwright__browser_click",
+      "Bash(npm install:*)",
+      "Bash(dotnet build:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(dotnet add package:*)",
+      "Bash(dotnet list:*)",
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "Bash(git init:*)",
+      "Bash(git remote add:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

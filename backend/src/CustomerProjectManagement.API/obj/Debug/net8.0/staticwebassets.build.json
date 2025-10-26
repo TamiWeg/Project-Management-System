@@ -1,0 +1,19 @@
+{
+  "Version": 1,
+  "Hash": "cTGplnsnk5ZTeixEhJt3fsH1x2L0+f/iDbdZzJfdeAM=",
+  "Source": "CustomerProjectManagement.API",
+  "BasePath": "_content/CustomerProjectManagement.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "CustomerProjectManagement.API\\wwwroot",
+      "Source": "CustomerProjectManagement.API",
+      "ContentRoot": "C:\\Users\\TOSHIBA\\Desktop\\Matritza\\MatritzaManagment\\backend\\src\\CustomerProjectManagement.API\\wwwroot\\",
+      "BasePath": "_content/CustomerProjectManagement.API",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": []
+}

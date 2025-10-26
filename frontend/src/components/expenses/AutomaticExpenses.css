@@ -1,0 +1,207 @@
+/* Automatic Expenses */
+.automatic-expenses {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border: 2px solid var(--warning-light);
+  background: linear-gradient(135deg, rgba(255, 165, 2, 0.05) 0%, rgba(255, 165, 2, 0.02) 100%);
+}
+
+.automatic-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid var(--gray-200);
+}
+
+.automatic-header h3 {
+  color: var(--warning);
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.2rem;
+}
+
+.toggle-details-btn {
+  padding: 8px 16px;
+  background: var(--warning-bg);
+  color: var(--warning);
+  border: 1px solid var(--warning);
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.toggle-details-btn:hover {
+  background: var(--warning);
+  color: white;
+}
+
+/* Summary */
+.automatic-summary {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 20px;
+}
+
+.summary-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.summary-label {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+.summary-amount {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--warning);
+}
+
+.summary-count {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+/* Employees Table */
+.employees-list {
+  margin: 20px 0;
+  overflow-x: auto;
+}
+
+.employees-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.employees-table thead {
+  background: var(--warning-bg);
+}
+
+.employees-table th {
+  padding: 12px;
+  text-align: right;
+  color: var(--warning);
+  font-weight: 600;
+  border-bottom: 2px solid var(--warning-light);
+}
+
+.employees-table tbody tr {
+  transition: background-color 0.3s ease;
+}
+
+.employees-table tbody tr:hover {
+  background: var(--gray-50);
+}
+
+.employees-table td {
+  padding: 12px;
+  text-align: right;
+  border-bottom: 1px solid var(--gray-100);
+}
+
+.employees-table td svg {
+  margin-left: 8px;
+  color: var(--warning);
+}
+
+.payment-type {
+  display: inline-block;
+  padding: 4px 10px;
+  background: var(--gray-100);
+  color: var(--text-secondary);
+  border-radius: 15px;
+  font-size: 0.85rem;
+}
+
+.employees-table .amount {
+  font-weight: 600;
+  color: var(--warning);
+}
+
+.employees-table tfoot {
+  background: var(--warning-bg);
+}
+
+.employees-table tfoot td {
+  padding: 12px;
+  font-weight: 600;
+  color: var(--warning);
+  border-top: 2px solid var(--warning-light);
+}
+
+/* Note */
+.automatic-note {
+  background: var(--info-bg);
+  color: var(--info);
+  padding: 12px;
+  border-radius: 6px;
+  margin-top: 15px;
+  border-right: 4px solid var(--info);
+}
+
+.automatic-note p {
+  margin: 0;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+}
+
+/* Loading State */
+.automatic-expenses .loading {
+  text-align: center;
+  padding: 20px;
+  color: var(--text-secondary);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .automatic-expenses {
+    padding: 15px;
+  }
+
+  .automatic-header {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .automatic-summary {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .summary-item {
+    justify-content: space-between;
+    padding: 10px;
+    background: var(--gray-50);
+    border-radius: 6px;
+  }
+
+  .toggle-details-btn {
+    width: 100%;
+  }
+
+  .employees-table {
+    font-size: 0.9rem;
+  }
+
+  .employees-table th,
+  .employees-table td {
+    padding: 8px;
+  }
+}

@@ -1,0 +1,229 @@
+/* Salary History Modal Specific Styling */
+.salary-history-modal {
+  max-width: 850px;
+}
+
+/* Frame styling for salary records */
+.salary-record-frame {
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+.salary-record-frame:hover {
+  border-color: var(--gray-300);
+  box-shadow: var(--shadow);
+}
+
+.salary-record-frame.active {
+  border-color: var(--primary);
+  background: rgba(59, 130, 246, 0.02);
+}
+
+.salary-record-frame.inactive {
+  background: rgba(249, 250, 251, 0.8);
+  border-color: var(--gray-200);
+}
+
+/* Add button section styling */
+.add-salary-section {
+  padding: 1.5rem 2rem;
+  border-top: 1px solid var(--gray-100);
+  text-align: center;
+}
+
+.add-salary-section .btn {
+  padding: 0.75rem 1.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  border: none;
+  cursor: pointer;
+  transition: var(--transition);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  justify-content: center;
+  min-width: 200px;
+}
+
+.add-salary-section .btn-primary {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+  color: white;
+  box-shadow: var(--shadow);
+}
+
+.add-salary-section .btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+}
+
+/* Add form styling */
+.add-salary-form {
+  padding: 1.5rem 2rem;
+  border-top: 1px solid var(--gray-100);
+  background: rgba(248, 250, 252, 0.5);
+}
+
+.add-salary-form h3 {
+  margin: 0 0 1.25rem 0;
+  color: var(--gray-800);
+  font-size: 1.125rem;
+  font-weight: 600;
+  text-align: right;
+}
+
+.add-salary-form .form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.add-salary-form .form-group {
+  margin-bottom: 1rem;
+}
+
+.add-salary-form .form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: var(--gray-700);
+  font-size: 0.875rem;
+  text-align: right;
+}
+
+.add-salary-form .form-group input,
+.add-salary-form .form-group select,
+.add-salary-form .form-group textarea {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 2px solid var(--gray-200);
+  border-radius: var(--radius-md);
+  font-size: 0.875rem;
+  transition: var(--transition);
+  background: rgba(255, 255, 255, 0.9);
+  font-family: inherit;
+  text-align: right;
+}
+
+.add-salary-form .form-group input:focus,
+.add-salary-form .form-group select:focus,
+.add-salary-form .form-group textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+  background: white;
+}
+
+.add-salary-form .form-group input.error,
+.add-salary-form .form-group select.error,
+.add-salary-form .form-group textarea.error {
+  border-color: var(--danger);
+  background: rgba(239, 68, 68, 0.05);
+}
+
+.add-salary-form .error-message {
+  color: var(--danger);
+  font-size: 0.75rem;
+  margin-top: 0.25rem;
+  text-align: right;
+}
+
+.add-salary-form .form-group textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.add-salary-form .form-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+  align-items: center;
+  margin-top: 1.5rem;
+  direction: rtl;
+}
+
+.add-salary-form .btn {
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius-md);
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: none;
+  text-decoration: none;
+  justify-content: center;
+  min-width: 120px;
+}
+
+.add-salary-form .btn-secondary {
+  background: linear-gradient(135deg, var(--gray-100) 0%, var(--gray-200) 100%);
+  color: var(--gray-700);
+  border: 1px solid var(--gray-300);
+}
+
+.add-salary-form .btn-secondary:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+  background: linear-gradient(135deg, var(--gray-200) 0%, var(--gray-300) 100%);
+}
+
+.add-salary-form .btn-primary {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+  color: white;
+  box-shadow: var(--shadow);
+}
+
+.add-salary-form .btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+}
+
+/* Loading and empty states */
+.loading-state,
+.empty-state {
+  text-align: center;
+  padding: 3rem 2rem;
+  color: var(--gray-500);
+}
+
+.loading-state .spinner {
+  animation: spin 1s linear infinite;
+  margin-right: 0.5rem;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .add-salary-form .form-row {
+    grid-template-columns: 1fr;
+  }
+  
+  .add-salary-form .form-actions {
+    flex-direction: column-reverse;
+    gap: 0.75rem;
+  }
+  
+  .add-salary-form .btn {
+    width: 100%;
+  }
+  
+  .salary-record-frame {
+    margin-bottom: 0.75rem;
+    padding: 1rem;
+  }
+}
